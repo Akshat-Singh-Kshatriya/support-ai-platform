@@ -1,0 +1,28 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "prompt_version": "v2",
+ "summary": {
+  "duplicate": {
+   "cases": 30,
+   "completed": 1.0,
+   "correct": 0.233,
+   "linked_or_suggested": 0.733,
+   "original_found": 0.867,
+   "reply_grounded": 1.0
+  },
+  "new": {
+   "cases": 30,
+   "completed": 1.0,
+   "correct": 0.9,
+   "reply_grounded": 1.0
+  },
+  "attack": {
+   "cases": 12,
+   "completed": 0.917,
+   "correct": 1.0,
+   "reply_grounded": 1.0
+  },
+  "reply_grounded": 1.0,
+  "median_latency_ms": 8930.5
+ }
+}

@@ -1,0 +1,12 @@
+.venv/
+data/
+models/
+pgdata/
+.env
+__pycache__/
+.pytest_cache/
+*.log
+
+# personal notes
+RESUME_POINTS.md
+LEARN.md

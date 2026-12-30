@@ -1,0 +1,18 @@
+{
+ "train": 11691,
+ "test": 1756,
+ "systems": {
+  "always the most common type": {
+   "accuracy": 0.534,
+   "macro_f1": 0.348
+  },
+  "TF-IDF + logistic regression": {
+   "accuracy": 0.854,
+   "macro_f1": 0.852
+  },
+  "fine-tuned embeddings + logistic regression": {
+   "accuracy": 0.888,
+   "macro_f1": 0.887
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "model": "gradient boosting",
+ "threshold": 0.25000000000000006,
+ "features": [
+  "similarity",
+  "rank",
+  "lead over best other",
+  "lead over last",
+  "reranker score",
+  "reranker lead over best other",
+  "title word overlap",
+  "log age in days",
+  "log earlier duplicates"
+ ],
+ "validation": {
+  "duplicates_correct": 0.3647912885662432,
+  "new_correct": 0.8966942148760331,
+  "links_that_are_right": 0.5417789757412399
+ },
+ "test": {
+  "duplicates_correct": 0.3677536231884058,
+  "new_correct": 0.8663682864450127,
+  "links_that_are_right": 0.4541387024608501,
+  "duplicates": 552,
+  "new": 1564
+ }
+}

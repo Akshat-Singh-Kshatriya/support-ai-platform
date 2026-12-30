@@ -1,0 +1,6 @@
+# Install PyTorch with GPU support first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+sentence-transformers[train]
+transformers
+accelerate
+-r requirements-ci.txt

@@ -1,0 +1,13 @@
+fastapi[standard]
+psycopg[binary]
+pgvector
+pixeltable-pgserver
+python-dotenv
+requests
+numpy
+pandas
+scikit-learn
+joblib
+streamlit
+anthropic
+pytest
